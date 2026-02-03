@@ -1,0 +1,55 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mnm
+  title: MNM
+  description: MNM
+  tags:
+    - android
+    - kotlin
+    - mobile
+
+  annotations:
+    github.com/project-slug: davyyelor/-app-movil
+    jenkins.io/job-full-name: backstage/MNM
+
+  links:
+    - url: https://github.com/davyyelor/-app-movil
+      title: GitHub Repository
+      icon: github
+
+    - url: http://localhost:8080/job/backstage/job/MNM/
+      title: Jenkins Build
+      icon: jenkins
+
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:aplicaciones-moviles
+
+  
+  consumesApis:
+  
+    - api:default/api-login
+  
+  
+
+  
+  providesApis:
+  
+    - api:default/api-login
+  
+    - api:default/api-cercanias
+  
+  
+
+  
+  dependsOn:
+  
+    - resource:default/bd
+  
+    - resource:default/s3
+  
+  
+
+
